@@ -1,5 +1,5 @@
-# Visualizing Fire Scars Through False Color
-## EDS 220 Homework Assignment #4
+# Eaton and Palisades Fires: Fire Scars and Social Considerations
+## Visualizing landscape fire scars and social factors in areas impacted by the 2025 Eaton and Palisades fires
 
 ## About
 
@@ -12,7 +12,7 @@ The code outputs are true color imagery of the Los Angeles area and a map of the
 ## Repository Structure:
 
 ```{python}
-eds220-hwk4
+eaton-palisades-fire-analysis
 └─── README.md
 └─── hwk4-task2-false-color-PIERCE.ipynb      # notebook containing all assignment code
 └───.gitignore
