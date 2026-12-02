@@ -20,10 +20,10 @@ The `social-dimensions-analysis.ipynb` notebook uses fire perimeter data [(Count
 ```{python}
 eaton-palisades-fire-analysis
 └─── README.md
-└─── false-color-analysis.ipynb     
-└─── social-dimensions-analysis.ipynb 
+└─── false-color-analysis.ipynb              # notebook containing Part 1 analysis code
+└─── social-dimensions-analysis.ipynb        # notebook containing Part 2 analysis code
 └───.gitignore
-     └───data                                 # folder containing data files for analysis
+     └───data                                # folder containing data files for analysis
          └─── Eaton_Perimeter_20250121
          |   └─── Eaton_Perimeter_20250121 shapefile
          └─── Palisades_Perimeter_20250121
