@@ -15,7 +15,7 @@ The `false-color-analysis.ipynb` notebook uses fire perimeter data [(County of L
 
 The `social-dimensions-analysis.ipynb` notebook uses fire perimeter data [(County of Los Angeles Open Data, 2026)](#references-and-data-sources) and Environmental Justice Index (EJI) data [(Centers for Disease Control and Prevention and Agency for Toxic Substances and Disease Registry, 2024)](#references-and-data-sources) to visually compare the percentile rank of the percentage of residents below the 200% poverty line across the fire areas.
 
-The analyses contained in this repository is presented in a blog post on my personal website: https://pr-scilla.github.io/posts/2026-12-02-eds220-final/
+The analysis contained in this repository is presented in a blog post on my personal website: https://pr-scilla.github.io/posts/2026-12-02-eds220-final/
 
 ## Repository Structure:
 
