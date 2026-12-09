@@ -1,6 +1,9 @@
 # Eaton and Palisades Fires: Fire Scars and Social Considerations
 ## Visualizing landscape fire scars and social factors in areas impacted by the 2025 Eaton and Palisades fires
 
+![A firefighter battling the Eaton Fire](eaton_fire.png)
+*A firefighter battling the Eaton Fire, January 2025. Image credit: [People](https://people.com/eaton-and-palisades-wildfires-are-fully-contained-authorities-8780189)*
+
 ## About
 
 The January 2025 Eaton and Palisades fires consumed more than 38,000 acres of Los Angeles County [(Cal OES News, 2026)](#references-and-data-sources). Tens of thousands of residents were displaced, thousands of structures were destroyed, and large areas of the foothills and coast sustained severe damage. Wildfire impacts extend far beyond the initial blaze, with social factors shaping how and when communities evacuate and recover.
@@ -24,6 +27,7 @@ eaton-palisades-fire-analysis
 └─── README.md
 └─── false-color-analysis.ipynb              # notebook containing Part 1 analysis code
 └─── social-dimensions-analysis.ipynb        # notebook containing Part 2 analysis code
+└─── eaton_fire.png                          # Eaton fire image 
 └───.gitignore
      └───data                                # folder containing data files for analysis
          └─── Eaton_Perimeter_20250121
